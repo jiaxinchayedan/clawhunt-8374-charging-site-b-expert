@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案例页 · 橙砂能源园区充电设施官网｜企业官网 · Visual Coding 网站开发 · 专家</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body data-page="case">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">橙砂能源</span>
+      <span class="brand-sub">园区充电设施</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="cases.html" aria-current="page" data-accent="current">案例库</a>
+      <a href="contact.html">合作咨询<span class="badge" id="nav-badge" hidden></span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="case-content" hidden>
+    <section class="page-head wrap">
+      <h1 class="page-title" id="case-title"></h1>
+      <p class="page-lead" id="case-sub"></p>
+    </section>
+
+    <section class="wrap case-main">
+      <div class="panel">
+        <h2 class="section-title">基础数据</h2>
+        <dl class="kv" id="case-facts"></dl>
+      </div>
+      <div class="panel">
+        <h2 class="section-title">派生指标</h2>
+        <dl class="kv" id="case-derived"></dl>
+        <div class="case-actions">
+          <button type="button" class="btn btn-primary" id="case-add" data-accent="action" aria-pressed="false">加入咨询单</button>
+          <a class="link" href="contact.html">去合作咨询</a>
+        </div>
+        <p class="hint" id="case-hint" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="wrap case-back">
+      <a class="link" id="case-back" href="cases.html">返回案例库</a>
+    </section>
+  </div>
+
+  <section class="wrap" id="case-missing" hidden>
+    <div class="empty">
+      <h2 class="section-title">没有找到这个案例</h2>
+      <p>案例编号不在台账里。</p>
+      <a class="btn" href="cases.html">回到案例库</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>橙砂能源 · 园区充电设施服务商</p>
+    <p>企业官网 · Visual Coding 网站开发 · 专家 · 自拟委托，案例数据为合成</p>
+  </div>
+</footer>
+
+<script src="assets/cases.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

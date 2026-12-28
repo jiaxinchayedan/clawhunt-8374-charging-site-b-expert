@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="Microsoft YaHei, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif">
+<title>案例库版式参考图（自绘，数字取自 cases.csv）</title>
+<rect width="1440" height="900" fill="#F5EDE0"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#D9CDB9" stroke-width="1"/>
+<rect x="100" y="18" width="28" height="28" rx="6" fill="#1E1A16"/>
+<path d="M116 23 L109 33 H114 L111 41 L119 30 H114 Z" fill="#F5EDE0"/>
+<text x="140" y="39" font-size="18" fill="#1E1A16" font-weight="700" text-anchor="start">橙砂能源</text>
+<text x="222" y="39" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">园区充电设施</text>
+<text x="1090" y="39" font-size="16" fill="#5C5348" font-weight="400" text-anchor="start">首页</text>
+<text x="1160" y="39" font-size="16" fill="#9A3412" font-weight="700" text-anchor="start">案例库</text>
+<line x1="1158" y1="50" x2="1210" y2="50" stroke="#C2410C" stroke-width="2"/>
+<text x="1250" y="39" font-size="16" fill="#5C5348" font-weight="400" text-anchor="start">合作咨询</text>
+<text x="100" y="118" font-size="36" fill="#1E1A16" font-weight="700" text-anchor="start">按场地条件筛案例</text>
+<text x="100" y="152" font-size="16" fill="#5C5348" font-weight="400" text-anchor="start">填入车位数与日均充电时长，案例按 ±20% 区间匹配；回收期与单桩投资由案例数据推导。</text>
+<rect x="0" y="176" width="1440" height="112" fill="#EDE2CF"/>
+<line x1="0" y1="176" x2="1440" y2="176" stroke="#D9CDB9" stroke-width="1"/>
+<line x1="0" y1="288" x2="1440" y2="288" stroke="#D9CDB9" stroke-width="1"/>
+<text x="150" y="206" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">行业</text>
+<rect x="150" y="216" width="150" height="40" rx="10" fill="#FCF9F4" stroke="#D9CDB9" stroke-width="1"/>
+<text x="162" y="242" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">全部行业</text>
+<text x="310" y="206" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">功率档</text>
+<rect x="310" y="216" width="150" height="40" rx="10" fill="#FCF9F4" stroke="#D9CDB9" stroke-width="1"/>
+<text x="322" y="242" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">全部功率档</text>
+<text x="470" y="206" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">排序</text>
+<rect x="470" y="216" width="150" height="40" rx="10" fill="#FCF9F4" stroke="#D9CDB9" stroke-width="1"/>
+<text x="482" y="242" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">回收期最短优先</text>
+<text x="660" y="206" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">车位（个）</text>
+<rect x="660" y="216" width="130" height="40" rx="10" fill="#FCF9F4" stroke="#D9CDB9" stroke-width="1"/>
+<text x="672" y="242" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">80</text>
+<text x="800" y="206" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">日均时长（小时）</text>
+<rect x="800" y="216" width="130" height="40" rx="10" fill="#FCF9F4" stroke="#D9CDB9" stroke-width="1"/>
+<text x="812" y="242" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">6.0</text>
+<rect x="950" y="216" width="112" height="40" rx="6" fill="none" stroke="#5C5348" stroke-width="1"/>
+<text x="1006" y="242" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="middle">清空筛选</text>
+<text x="100" y="274" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">车位与日均时长留空表示不限；填入后，与案例相差超过 20% 的不计入。</text>
+<text x="100" y="330" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">匹配案例数</text>
+<text x="100" y="376" font-size="40" fill="#1E1A16" font-weight="700" text-anchor="start">6</text>
+<text x="133" y="376" font-size="16" fill="#5C5348" font-weight="400" text-anchor="start">个</text>
+<text x="500" y="330" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">最短回收期</text>
+<text x="500" y="376" font-size="40" fill="#1E1A16" font-weight="700" text-anchor="start">21.2</text>
+<text x="602" y="376" font-size="16" fill="#5C5348" font-weight="400" text-anchor="start">个月</text>
+<text x="900" y="330" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">平均单桩投资</text>
+<text x="900" y="376" font-size="40" fill="#1E1A16" font-weight="700" text-anchor="start">98,374</text>
+<text x="1048" y="376" font-size="16" fill="#5C5348" font-weight="400" text-anchor="start">元/桩</text>
+<line x1="100" y1="414" x2="1340" y2="414" stroke="#1E1A16" stroke-width="2"/>
+<text x="110" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">编号</text>
+<text x="240" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">行业</text>
+<text x="330" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">功率</text>
+<text x="430" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">桩数</text>
+<text x="500" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">车位</text>
+<text x="580" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">日均时长</text>
+<text x="690" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">投资</text>
+<text x="830" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">月节省</text>
+<text x="960" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">回收期</text>
+<text x="1080" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">单桩投资</text>
+<text x="1210" y="440" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">案例页</text>
+<line x1="100" y1="452" x2="1340" y2="452" stroke="#D9CDB9" stroke-width="1"/>
+<text x="110" y="481" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">CS-003</text>
+<text x="240" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">制造园</text>
+<text x="330" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">180 kW</text>
+<text x="430" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">15</text>
+<text x="500" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">90</text>
+<text x="580" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">7.5 小时</text>
+<text x="690" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥1,717,500</text>
+<text x="830" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥81,000</text>
+<text x="960" y="481" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">21.2 个月</text>
+<text x="1080" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥114,500</text>
+<text x="1210" y="481" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">案例页</text>
+<line x1="100" y1="498" x2="1340" y2="498" stroke="#D9CDB9" stroke-width="1"/>
+<text x="110" y="527" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">CS-021</text>
+<text x="240" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">物流园</text>
+<text x="330" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">110 kW</text>
+<text x="430" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">18</text>
+<text x="500" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">90</text>
+<text x="580" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">6.5 小时</text>
+<text x="690" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥1,422,000</text>
+<text x="830" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥61,200</text>
+<text x="960" y="527" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">23.2 个月</text>
+<text x="1080" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥79,000</text>
+<text x="1210" y="527" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">案例页</text>
+<line x1="100" y1="544" x2="1340" y2="544" stroke="#D9CDB9" stroke-width="1"/>
+<text x="110" y="573" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">CS-029</text>
+<text x="240" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">物流园</text>
+<text x="330" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">120 kW</text>
+<text x="430" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">16</text>
+<text x="500" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">80</text>
+<text x="580" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">6.0 小时</text>
+<text x="690" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥1,360,000</text>
+<text x="830" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥52,800</text>
+<text x="960" y="573" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">25.8 个月</text>
+<text x="1080" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥85,000</text>
+<text x="1210" y="573" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">案例页</text>
+<line x1="100" y1="590" x2="1340" y2="590" stroke="#D9CDB9" stroke-width="1"/>
+<rect x="100" y="598" width="1240" height="160" rx="10" fill="#FCF9F4" stroke="#D9CDB9" stroke-width="1"/>
+<rect x="100" y="598" width="2" height="160" fill="#C2410C"/>
+<text x="130" y="632" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">每车位投资</text>
+<text x="130" y="664" font-size="24" fill="#1E1A16" font-weight="700" text-anchor="start">¥17,000</text>
+<text x="290" y="632" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">月节省每桩</text>
+<text x="290" y="664" font-size="24" fill="#1E1A16" font-weight="700" text-anchor="start">¥3,300</text>
+<text x="450" y="632" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">每桩车位</text>
+<text x="450" y="664" font-size="24" fill="#1E1A16" font-weight="700" text-anchor="start">5.0 个</text>
+<text x="130" y="706" font-size="16" fill="#1E1A16" text-decoration="underline">案例页列出全部派生指标</text>
+<text x="700" y="632" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">按我的场地估算</text>
+<text x="700" y="658" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">车位（个）</text>
+<rect x="700" y="666" width="96" height="36" rx="10" fill="#FCF9F4" stroke="#D9CDB9" stroke-width="1"/>
+<text x="712" y="690" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">80</text>
+<text x="812" y="658" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">日均时长（小时）</text>
+<rect x="812" y="666" width="96" height="36" rx="10" fill="#FCF9F4" stroke="#D9CDB9" stroke-width="1"/>
+<text x="824" y="690" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">6.0</text>
+<text x="700" y="730" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">估算回收期 25.8 个月 · 车位 ±0.0%，时长 ±0.0%，在 ±20% 区间内</text>
+<text x="700" y="750" font-size="14" fill="#5C5348" font-weight="400" text-anchor="start">按车位与时长等比折算，未计规模效应。</text>
+<line x1="100" y1="758" x2="1340" y2="758" stroke="#D9CDB9" stroke-width="1"/>
+<text x="110" y="787" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">CS-013</text>
+<text x="240" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">物流园</text>
+<text x="330" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">180 kW</text>
+<text x="430" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">17</text>
+<text x="500" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">85</text>
+<text x="580" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">5.5 小时</text>
+<text x="690" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥2,142,000</text>
+<text x="830" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥81,600</text>
+<text x="960" y="787" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">26.3 个月</text>
+<text x="1080" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥126,000</text>
+<text x="1210" y="787" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">案例页</text>
+<line x1="100" y1="804" x2="1340" y2="804" stroke="#D9CDB9" stroke-width="1"/>
+<text x="110" y="833" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">CS-019</text>
+<text x="240" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">冷链园</text>
+<text x="330" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">140 kW</text>
+<text x="430" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">16</text>
+<text x="500" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">95</text>
+<text x="580" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">6.0 小时</text>
+<text x="690" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥1,248,000</text>
+<text x="830" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥35,200</text>
+<text x="960" y="833" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">35.5 个月</text>
+<text x="1080" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥78,000</text>
+<text x="1210" y="833" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">案例页</text>
+<line x1="100" y1="850" x2="1340" y2="850" stroke="#D9CDB9" stroke-width="1"/>
+<text x="110" y="879" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">CS-040</text>
+<text x="240" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">冷链园</text>
+<text x="330" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">150 kW</text>
+<text x="430" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">13</text>
+<text x="500" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">90</text>
+<text x="580" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">5.5 小时</text>
+<text x="690" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥1,456,000</text>
+<text x="830" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥24,700</text>
+<text x="960" y="879" font-size="16" fill="#1E1A16" font-weight="700" text-anchor="start">58.9 个月</text>
+<text x="1080" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">¥112,000</text>
+<text x="1210" y="879" font-size="16" fill="#1E1A16" font-weight="400" text-anchor="start">案例页</text>
+<line x1="100" y1="896" x2="1340" y2="896" stroke="#D9CDB9" stroke-width="1"/>
+</svg>

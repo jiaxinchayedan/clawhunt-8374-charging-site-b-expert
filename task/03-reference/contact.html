@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>合作咨询 · 橙砂能源园区充电设施官网｜企业官网 · Visual Coding 网站开发 · 专家</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body data-page="contact">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">橙砂能源</span>
+      <span class="brand-sub">园区充电设施</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="cases.html">案例库</a>
+      <a href="contact.html" aria-current="page" data-accent="current">合作咨询<span class="badge" id="nav-badge" hidden></span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head wrap">
+    <h1 class="page-title">合作咨询</h1>
+    <p class="page-lead">三步填完：确认咨询单、留下联系方式、写清需求。查对通过后给出成功回执。</p>
+  </section>
+
+  <section class="wrap contact-main">
+    <ol class="steps" id="steps">
+      <li><button type="button" class="step-tab" data-step="1" aria-current="step" data-accent="current">① 咨询单</button></li>
+      <li><button type="button" class="step-tab" data-step="2">② 联系信息</button></li>
+      <li><button type="button" class="step-tab" data-step="3">③ 留言与查对</button></li>
+    </ol>
+
+    <form id="contact-form" novalidate>
+      <fieldset class="step" data-step="1">
+        <legend>咨询单</legend>
+        <div class="empty" id="inq-empty">
+          <p class="section-title">咨询单为空</p>
+          <p>到案例页把想了解的案例加入咨询单，再回来填写。</p>
+          <a class="btn" href="cases.html">去案例库挑案例</a>
+        </div>
+        <ul class="inq-list" id="inq-list" hidden></ul>
+        <div class="step-nav">
+          <button type="button" class="btn" data-go="2">下一步</button>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="2" hidden>
+        <legend>联系信息</legend>
+        <div class="form-grid">
+          <div class="form-field">
+            <label class="field-label" for="c-name">姓名</label>
+            <input class="control" id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <p class="err" id="e-name" role="alert"></p>
+          </div>
+          <div class="form-field">
+            <label class="field-label" for="c-phone">联系电话</label>
+            <input class="control" id="c-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone">
+            <p class="err" id="e-phone" role="alert"></p>
+          </div>
+          <div class="form-field is-wide">
+            <label class="field-label" for="c-email">邮箱</label>
+            <input class="control" id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+            <p class="err" id="e-email" role="alert"></p>
+          </div>
+        </div>
+        <div class="step-nav">
+          <button type="button" class="btn" data-go="1">上一步</button>
+          <button type="button" class="btn" data-go="3">下一步</button>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="3" hidden>
+        <legend>留言与查对</legend>
+        <div class="form-grid">
+          <div class="form-field is-wide">
+            <label class="field-label" for="c-note">留言</label>
+            <textarea class="control" id="c-note" name="note" rows="4" required aria-describedby="e-note"></textarea>
+            <p class="err" id="e-note" role="alert"></p>
+          </div>
+        </div>
+        <div class="review" id="review" aria-label="查对预览"></div>
+        <p class="hint" id="send-hint" role="status" aria-live="polite"></p>
+        <div class="step-nav">
+          <button type="button" class="btn" data-go="2">上一步</button>
+          <button type="submit" class="btn btn-primary" id="c-send" data-accent="action">查对后发送</button>
+        </div>
+      </fieldset>
+    </form>
+
+    <div class="success" id="c-success" role="status" hidden>
+      <h2 class="section-title">发送成功（本地查对通过）</h2>
+      <p>本样本不含后台与邮件发送，内容只在本页显示。</p>
+      <dl class="kv" id="c-summary"></dl>
+      <button type="button" class="btn" id="c-again">再填一份</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>橙砂能源 · 园区充电设施服务商</p>
+    <p>企业官网 · Visual Coding 网站开发 · 专家 · 自拟委托，案例数据为合成</p>
+  </div>
+</footer>
+
+<script src="assets/cases.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
